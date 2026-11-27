@@ -32,7 +32,7 @@ Both projects start with `docker compose up` and have the commit history and pul
 
 ## How I work
 
-Task → branch → pull request → tests → merge. I use an AI coding assistant (Claude Code) in this workflow, and the history shows it openly.
+Task → branch → pull request → tests → merge. Commit history and pull requests are public in both projects.
 
 ## Contact
 
@@ -78,7 +78,7 @@ Task → branch → pull request → tests → merge. I use an AI coding assista
 
 ### Как работаю
 
-Задача → ветка → pull request → тесты → merge. В этом процессе я использую ИИ-ассистента (Claude Code), и история коммитов это показывает открыто.
+Задача → ветка → pull request → тесты → merge. История коммитов и pull request'ов в обоих проектах открыта.
 
 ### Контакты
 
