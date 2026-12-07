@@ -9,10 +9,11 @@ Money is stored as integers, business rules live in config, every change goes th
 
 | Project | What it is | Stack |
 |---|---|---|
+| [DjangoStudyProject](https://github.com/Vovakesh100/DjangoStudyProject) — [**live demo**](https://vovakesh100.pythonanywhere.com/) | Small social network: authentication with `django.contrib.auth`, server-side permission checks (users change only their own data), profiles, posts, friend requests, a friends feed, comments and likes. Secrets and security settings come from the environment, registration is closed on the demo. 136 tests. Synthetic data only; the demo sign-in is shown on the login page. | Python · Django · SQLite · HTML/CSS · PythonAnywhere |
 | [coupon-budget-services](https://github.com/Vovakesh100/coupon-budget-services) | HTTP service that issues coupons against campaign budgets. Concurrent redemptions never overspend: spend and the redemption check live in Redis (Lua), redeem is idempotent (`Idempotency-Key`), amounts are integer micro units, limits come from a versioned settings file. 115 tests incl. property-based and concurrency tests. *Work in progress.* | Python · FastAPI · Redis (Lua) · PostgreSQL · async SQLAlchemy · Alembic · Docker Compose · pytest · Hypothesis |
 | [n8n-report-automation](https://github.com/Vovakesh100/n8n-report-automation) | Daily sales report: reads a CSV, builds a per-date summary in Python and sends it to Telegram every morning at 09:00 through an n8n workflow. Synthetic data only. | Python · n8n · Telegram Bot API · Docker Compose · pytest |
 
-Both projects start with `docker compose up` and have the commit history and pull requests public.
+coupon-budget-services and n8n-report-automation start with `docker compose up`. All three have public commit history and pull requests.
 
 ## 🛠️ Tech Stack
 
@@ -32,7 +33,7 @@ Both projects start with `docker compose up` and have the commit history and pul
 
 ## How I work
 
-Task → branch → pull request → tests → merge. Commit history and pull requests are public in both projects.
+Task → branch → pull request → tests → merge. Commit history and pull requests are public in all three projects.
 
 ## Contact
 
@@ -57,6 +58,7 @@ Task → branch → pull request → tests → merge. Commit history and pull re
 
 | Проект | Что это | Стек |
 |---|---|---|
+| [DjangoStudyProject](https://github.com/Vovakesh100/DjangoStudyProject) — [**живое демо**](https://vovakesh100.pythonanywhere.com/) | Небольшая соцсеть: аутентификация на `django.contrib.auth`, проверка прав на сервере (пользователь меняет только свои данные), профили, посты, заявки в друзья, лента друзей, комментарии и лайки. Секреты и настройки безопасности берутся из окружения, регистрация на демо закрыта. 136 тестов. Только синтетические данные; вход в демо показан на странице логина. | Python · Django · SQLite · HTML/CSS · PythonAnywhere |
 | [coupon-budget-services](https://github.com/Vovakesh100/coupon-budget-services) | HTTP-сервис выдачи купонов под бюджеты кампаний. Параллельные погашения не превышают бюджет: расход и проверка погашения живут в Redis (Lua), погашение идемпотентно (`Idempotency-Key`), суммы в целых micro-единицах, лимиты берутся из версионированного файла настроек. 115 тестов, включая property-based и конкурентные. *В разработке.* | Python · FastAPI · Redis (Lua) · PostgreSQL · async SQLAlchemy · Alembic · Docker Compose · pytest · Hypothesis |
 | [n8n-report-automation](https://github.com/Vovakesh100/n8n-report-automation) | Ежедневный отчёт по продажам: читает CSV, считает сводку по датам на Python и каждое утро в 09:00 отправляет в Telegram через workflow n8n. Только синтетические данные. | Python · n8n · Telegram Bot API · Docker Compose · pytest |
 
@@ -78,7 +80,7 @@ Task → branch → pull request → tests → merge. Commit history and pull re
 
 ### Как работаю
 
-Задача → ветка → pull request → тесты → merge. История коммитов и pull request'ов в обоих проектах открыта.
+Задача → ветка → pull request → тесты → merge. История коммитов и pull request'ов во всех трёх проектах открыта.
 
 ### Контакты
 
